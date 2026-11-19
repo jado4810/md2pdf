@@ -5,7 +5,7 @@
 * Migrate container image to Node26LTS
 * Migrate to Mermaid12
     * Using old "dagre" layout engine for now
-    * To use new elk engine, modify md2pdf.js and change options in `mermaid.initialize`
+    * To use new "elk" engine, edit options of `mermaid.initialize` in md2pdf.js
 * Migrate to Chromium147 and Puppeteer25.17
 * Migrate some other NodeJS libraries
 
