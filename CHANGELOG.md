@@ -1,12 +1,22 @@
 # md2pdf - Changelog
 
-## Version 0.14.0
+## Version 1.18.160.0
 
+* Bump to version 1, the first major release version
+    * Now the version numbers are assigned according to the following rule:
+
+      F̲e̲a̲t̲u̲r̲e̲ ̲v̲e̲r̲s̲i̲o̲n̲.M̲a̲r̲k̲e̲d̲ ̲v̲e̲r̲s̲i̲o̲n̲.C̲h̲r̲o̲m̲i̲u̲m̲ ̲v̲e̲r̲s̲i̲o̲n̲.P̲a̲t̲c̲h̲ ̲v̲e̲r̲s̲i̲o̲n̲
+
+        * Feature version will be incremented by each new feature or significant
+          infrastructure update; just like minor versions of beta updates
+        * Marked version follows the major version of bundled Marked
+        * Chromium version follows the major version of bundled Chromium
+        * Patch version marks the other minor tweaks or bugfixes
 * Migrate container image to Node26LTS
 * Migrate to Mermaid12
     * Using old "dagre" layout engine for now
     * To use new "elk" engine, edit options of `mermaid.initialize` in md2pdf.js
-* Migrate to Chromium147 and Puppeteer25.17
+* Migrate to Chromium157 and Puppeteer25.17
 * Migrate some other NodeJS libraries
 
 ## Version 0.13.6 (2026-10-25)
